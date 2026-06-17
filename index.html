@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="keywords" content="HTML, CSS">
+    <meta name="description" content=" Paginação em HTML e CSS.">
+    <meta name="author" content="Luana Rocha Miron">
+    <meta name="robots" content="index,follow">
+    <meta name="X-UA-Compatible" content="IE=7">
+    <link rel="shortcut icon" href="img/icone.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <title>Paginação</title>
+</head>
+ <body>
+      <div class="container">
+         <ul class="pagination">
+            <li><a href="#">Previous</a></li>
+            <li><a href="#">1</a></li>
+            <li><a href="#">2</a></li>
+            <li><a href="#">3</a></li>
+            <li><a href="#">4</a></li>
+            <li><a href="#">5</a></li>
+            <li><a href="#">6</a></li>
+            <li><a href="#">7</a></li>
+            <li><a href="#">8</a></li>
+            <li><a href="#">Next</a></li>
+         </ul>
+      </div>
+      <script>
+         $("li").click(function(){
+           $(this).addClass("active").siblings().removeClass("active");
+         });
+      </script>
+   </body>
+</html>
